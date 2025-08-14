@@ -1,0 +1,13 @@
+﻿CREATE TABLE emp (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    FirstName NVARCHAR(50) NOT NULL,
+    LastName NVARCHAR(50) NULL,
+    UserName NVARCHAR(50) NOT NULL UNIQUE,
+    Password NVARCHAR(255) NOT NULL,
+    PasswordSalt NVARCHAR(255) NULL,
+    Token NVARCHAR(MAX) NULL,
+    Email NVARCHAR(100) NULL,
+    Phone NVARCHAR(20) NULL,
+    DateOfBirth DATE NULL,
+    Gender NVARCHAR(10) NULL
+);

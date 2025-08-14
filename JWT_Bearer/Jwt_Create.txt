@@ -1,0 +1,19 @@
+﻿NuGet Packages Install karo :-
+
+dotnet add package Microsoft.AspNetCore.Authentication.JwtBearer
+dotnet add package System.IdentityModel.Tokens.Jwt
+
+appsettings.json me JWT config :- 
+
+{
+  "Jwt": {
+    "Key": "ThisIsASecretKeyForJwtDontShare",  
+    "Issuer": "MyAppIssuer",
+    "Audience": "MyAppAudience",
+    "ExpiryMinutes": 60
+  }
+}
+
+
+
+               
